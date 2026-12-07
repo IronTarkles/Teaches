@@ -67,6 +67,8 @@ These are the cards without a persons face
 - Treasury cards are tucked in the bottom, and also gain you the bonus you're covering up
     - Earn money equal to the current treasury value (point to the big cube on main board), and then decrease the treasury marker by one
     - After tucking them, treasury cards provide on ongoing passive effect
+- As a reminder, the total number of cards you can have tucked is dictated by your rubble track (2 at the start of the game)
+- To play another card to your playerboard when already full, you must first discard a card from your board to make room for it
 
 After playing a card to your board, you get to choose one of two options. The card that you played to your board does not matter after this point.
 
@@ -80,6 +82,7 @@ After playing a card to your board, you get to choose one of two options. The ca
 - A ship can hold as many goods as it's hull size (the number next to the box)
 - Select any docked ship with space and move as mnany goods from your warehouse to the space under that ship into one of the circular spaces.
     - You can sell to any ship, whether it is yours or not
+    - You can sell to as many ships as you like
 - For eadch good you sell
     - Gain money equal to the goods current price set on the main board price track
     - Gain money based on any modifiers on the ship (better ships can give you bonus coins per sale)
@@ -108,83 +111,94 @@ Since you're covering up an action when you take it, you can't take the same sta
 
 ###### State actions
 
-# RESUME HERE
+![Recruiting icon](images/lisboa/lisboa_officials.png)
 
-We will start with the builder's office (the green guy)
+- Recruiting state officials
+    - Move up to two state officials, those are your meeples, from your playerboard to two different nobles offices. 
+    - If the office has no free space for your official, determine which color has the most meeples in that office and move one to the plaza below to free up space for your meeple
+    - In the event of a tie, move one of each tied color
 
-Recruiting state officials (two men symbol)
+![Plan icon](images/lisboa/lisboa_plan.png)
 
-- Move up to two state officials, those are your meeples, from your playerboard to two different nobles offices. 
-- If the office has no free space for your official, determine which color has the most meeples in that office and move one to the plaza below to free up space for your meeple
-- In the event of a tie, move one of each tied color
+- Acquire a plan
+    - Take the top plan from either architects stack (gesture to the blue and green builders on the right side of the board)
+    - Place it on the proper space on your player board, architect side up.
+    - You can have any number of plans from both architects
 
-Acquire a plan (the paper)
+![Ship icon](images/lisboa/lisboa_ship.png)
 
-- Take the top plan from either architects stack (gesture to the blue and green builders on the right side of the board)
-- Place it on the proper space on your player board, architect side up.
-- You can have any number of plans from both architects
+- Build a ship
+    - Pay a number of different goods equal to the hull size of the ship visible in the shipyard (point to the ship cards on the main board)
+    - You pay the difference in size if you are replacing a ship in your portfolio
+    - If you replace a ship, the cargo stays where it was (it is loaded on to the new ship)
+    - Select an empty slot at the top of your board or discard a card to make room for the ship
+    - Move the treasury marker up one spce
+    - Earn the influence shown at the top of all your tucked cards, including the new ship (point at the influence track) More on the influence track later
 
-Next the Marquis office (the blue guy)
+![Ship icon](images/lisboa/lisboa_produce.png)
 
-Build a ship (the boat)
+- Produce goods
+    - From each store you own, take one good of its business type (the street that it is facing) from the supply. More on that in a bit
+    - Reminder that your limit of goods you can hold is 2 of each plus 1 additional for each rubble set you've completed
+    - Each type of good produced drops 1 money in price (regardless of how many of that good were produced), so the market marker for it moves accordingly (point at goods market price track)
 
-- Pay a number of different goods equal to the hull size of the ship visible in the shipyard (point to the ship cards on the main board)
-- You pay the difference in size if you are replacing a ship in your portfolio
-- If you replace a ship, the cargo stays where it was (it is loaded on to the new ship)
-- Select an empty slot at the top of your board or discard a card to make room for the ship
-- Move the tresury marker up one spce
-- Earn the influence shown at the top of all your tucked cards, including the new ship (point at the influence track) More on the influence track later
+![Cardinal icon](images/lisboa/lisboa_cardinal.png)
 
-Produce goods (the gears)
+- Meet the cardinal
+    - Advance the cardinal meeple clockwise one or two spaces. The spaces he moves are in between the clergy tiles.
+    - Take either one of the tiles now adjacent to the cardinal, placing it face up on your player board.
+    - You must have free space for this. Once you have 4 tiles, you cannot take this action.
+    - Check to see if the cardinal landed on or passed over an icon.
+    - Depending on symbols the cardinal has moved over, either increase the treasure marker 1 space, or perform a church scoring at the end of that players turn
+    - For church socring each player, starting with the player who moved the cardinal, decides whether to gain influence or not. 
+    - To gain influence, discard any amount of clergy tiles. Earn the points shown on the back of the tiles discarded. Gain influence shown on your playerboard's tucked cards ONLY ONCE.
 
-- From each store you own, take one good of its business type (the street that it is facing) from the supply. More on that in a bit
-- Reminder that your limit of goods you can hold is 2 of each plus 1 additional for each rubble set you've completed
-- Each type of good produced drops 1 money in price, so the market marker for it moves accordingly (point at goods market price track)
+![Favor icon](images/lisboa/lisboa_favor.png)
 
-Finally the Kings office (the pink one)
+- Get a royal favor
+    - Each royal favor tile depicts on of the nobles and allows you to take an extra action in that nobles office during another player's turn when the visit the royal court (which we haven't talked about yet)
+    - You can only get a royal favor that you do not already own. 
+    - Grab a tile and put it in the appropriate spot on your board.
 
-Meet the cardinal (cross with arrows)
 
-- Advance the cardinal meeple clockwise one or two spaces. The spaces he moves are in between the clergy tiles.
-- Take either one of the tiles now adjacent to the cardinal, placing it face up on your player board.
-- You must have free space for this. Once you have 4 tiles, you cannot take this action.
-- Check to see if the cardinal landed on or passed over an icon.
-- Depending on symbolss the cardinal has moved over, either increase the treasure marker 1 space, or perform a church scoring at the end of that players turn
-- For church socring each player, starting with the player who moved the cardinal, decides whether to gain influence or not. 
-- To gain influence, discard any amount of clergy tiles. Earn the points shown on the back of the tiles discarded. Gain influence shown on your tucked cards ONLY ONCE.
 
-Get a royal favor (the crown)
-
-- Each royal favor tile depicts on of the nobles and allows you to take an extra action in that nobles office during any other players turn
-- You can only get a royal favor that you do not already own. 
-- Grab a tile and put it in the appropriate spot on your board.
-
-TO REITERATE, PLAYING A CARD TO YOUR BOARD ALLOWS YOU TO THEN EITHER SELL GOODS TO SHIPS, OR TAKE STATE ACTIONS WITH A SINGLE NOBLE
-
-EACH OF THESE OPTIONS REQUIRES YOU TO PAY GOODS FROM YOUR STOREHOUSE, SO IF YOU DON'T HAVE GOODS (OR MONEY FOR NOBLES) THEN YOU CAN'T DO THESE OPTIONS
+- TO REITERATE:
+    - Playing a card to your board allows you to then either sell goods to ships, or take state actions
+    - Each of these options requires you to pay goods, so if you don't have any goods, you can't play a card to your playerboard and do a thing
 
 #### Playing card to the royal court
 
-- Instead of playing a card to your board, you can play to the court (gesture to the top part of the right side of the playerboard turn reminder)
+![Court icon](images/lisboa/lisboa_court.png)
+
+- Instead of playing a card to your board, you can play to the court (the main board)
 - If its a noble card, place it at the top of the nobles area and put your courier meeple on top of it
 - This is the noble you will visit, and this is where in influence track comes in
-- To meet with the noble, you must pay influence equal to the number of officials in his office that don't belong to you
-- There is a cost modifer to this action based on the position of the treasury cube as well. It can be cheaper or more expensive
-- You can then optionally take one of that noble's state actions first (still paying the resource)
-- You must then take the noble's main action (shown to the right of the state actions)
+    - To meet with the noble, you must pay influence 
+    - 1 influence for each of the officials in his office that don't belong to you
+    - Plus or minus influence on top of that based on the modifier to the left of the treasury cube.
+    - If you do not have enough influence, you can pay victory points 1:1
+- You can then optionally take ONE of that noble's state actions first WITHOUT PAYING A GOOD
+- You must then take the noble's main action (larger action shown to the right of the state action banner)
 
 ##### Green action: Build a store
+
+![Store icon](images/lisboa/lisboa_store.png)
 
 - The stores will go in the downtown area and will have the door (the triangle cut out) pointing towards a color street.
 - Grab a store from the line up on the side of the board next to the downtown area.
 - The street your store is facing is the type of good that it will produce
 - Gain the reward depicted on the land space
-- Take one rubble from the column or row where that building is built
-- Pay for the land:
-    - Pay the current treasury value
-    - Pay for each piece of rubble on in the row and column where the store was built
-    - Rubble in public building spots is NOT considered when paying
-    - Cost of rubble is shown below the city chart
+
+- When performing the next part of this action:
+    - We're only looking at rubble in the spaces to the south and immediate east of the downtown area
+    - NOT the rubble in the blue squares that shows another reward
+
+- Begin by taking one rubble from the column or row where that building is built, and put it on your playerboard
+- You must then pay for the land:
+    - First, ay the current treasury value
+    - Then, pay for each piece of rubble on in the row and column where the store was built
+    - Again, rubble in public building spots (blue squares) is NOT considered when paying
+    - Cost of rubble is shown below the city chart (one for blue, two for red, three for tan)
 - Choose a wooden house:
     - From your board, grab a house from one of the three house tracks.
     - You must grab the lowest from one of the tracks
@@ -200,23 +214,24 @@ EACH OF THESE OPTIONS REQUIRES YOU TO PAY GOODS FROM YOUR STOREHOUSE, SO IF YOU 
     - This means that a store with no relevant public buildings will score no points
     - Buildings can score on later turns once relevant public buildings are built. This means that a store could end up scoring multiple times.
 
-Stores will not refill to the side of the board until the end of your turn.
+Stores will not refill to the side of the board until the end of your turn. This is important for people following, more on that soon
 
 ##### Blue action: Take a decree
 
-Decrees earn you points at the end of the game. When you take this action, grab a decree from the display and put it face up next to your board.
+![Decree icon](images/lisboa/lisboa_decree.png)
 
-When you make a set of ruble tokens, you remove a rubble set token from your board and put it on the blue noble's face area.
-
-Whenever you take the decree action, you can remove one of your rubble set tokens from this area to then immediately grab a second decree.
-
-Decrees don't refill until the end of your turn.
+- Decrees earn you points at the end of the game. When you take this action, grab a decree from the display and put it face up next to your board.
+- Decrees do not refill unitl the end of your turn
+- When you make a set of ruble tokens, you remove a rubble set token from your board and put it on the blue noble's face area.
+- Whenever you take the decree action, you can remove one of your rubble set tokens from this area to then immediately grab a second decree. You can only do this once per action, so you can't use more than one cube in a single decree action to grab more than 2.
 
 ##### Pink action: Open a public building
 
+![Public building icon](images/lisboa/lisboa_public.png)
+
 Public buildings determine which stores will score, though they do not gain any points themselves. To open a public building:
 
-- Select a construction site at the west, north, or east side of downtown
+- Select a construction site (the blue squares) at the west, north, or east side of downtown
     - The north side buildings must have a color that matches the street on which it sits
     - West and East side buildings have no such restrictions
 - Take both rubble cubes from the space, put them on your playerboard, and receive the reward from the space
@@ -228,19 +243,24 @@ Public buildings determine which stores will score, though they do not gain any 
      - For east or west public buildings, the owner of each store in the same row earns points if the store faces a street of any of the colors on the public building
      - For north public buildings the owner of each store facing its street earns points
      - In both cases the number of points awarded in the number on the scoring tile at the bottom of the column
-- Immediately replenish the publich building spot on the main board with the next tile
+- Immediately replenish the public building spot on the main board with the next tile
+
+So public buildings will award points for matching stores whenever they are built, and public buildings already on the board will award points to newly constructed stores on later turns. 
 
 ##### Following a noble card played to the board
 
 If you have a favor tile matching the color card played to the board, you can spend it to take an action of the matching noble immediately after the current player finishes their turn.
 
+- If multiple players decide to do this, follow turns are resolved in turn order once the active player is done
 - This is considered to still be on that player's turn, so things that don't refill until the end of their turn have not refilled yet (like decrees or constructable stores)
 - You can choose either state action or the main action associated with the noble
 - Whichever you choose, that is the only thing that you do (so you can't do 2 state actions like if you were trading with that noble).
-- If you choose the state action you must pay the appropriate resource like normal
-- To do either, you must first pay influence for each official in that office that is not yours
+- If you choose the state action you do not pay a resource
+- To do either, you must first pay influence to visit the court like normal
 
-##### Playing a treasury card to the royal court
+#### Sponsor an event
+
+![Sponsor event icon](images/lisboa/lisboa_sponsor_event.png)
 
 Playing a treasury card to the royal court lets you host an event.
 
