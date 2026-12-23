@@ -39,3 +39,18 @@ After moving your die to a new action area:
 - You get one cocoa for each color die plus an extra one
 
 ### Worship
+
+If you end your die's movement in an action area that has a worship space, you can take a worship action
+
+- These action areas are at the corners of the board
+- There is a 5th one that has 3 separate lock spaces along one side as well
+- To do the worship action, you put the dies on the worship space (the one with the lock)
+- There is no cost do do this if the space is empty
+- If the space already has a die on it (from another player) you can pay 1 cocoa to unlock it and then place your die there.
+- You can't unlock one of your workers like this
+
+Once you have your die in the space, you can either
+
+- Activate the worship space ability
+- Grab the discovery tile if there is one there by paying the cost in the top left
+- Or you can pay 1 cocoa to activate the ability of the space and take the tile
