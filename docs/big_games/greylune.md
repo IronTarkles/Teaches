@@ -88,6 +88,7 @@ There are a few types of cards that work a little differently. Some have seal to
     - Items can reward victory points in the bottom left if you still have them at the end of the game
     - Potion items will have a reaction effect that works like the one on companions.
         - When thing in scroll happens, discard the potion to gain the reward shown next to the scroll
+        - Potions will also have a single seal on them. When you buy the potion, you get points equal to the seal.
     - Non potion items will have an action on them that you have to exhaust the card to use.
         - Some of these will require only exhausting the card, others will require you to also send a villager to the camp
     - As a summer action, you can activate one item

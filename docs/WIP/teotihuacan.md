@@ -54,3 +54,27 @@ Once you have your die in the space, you can either
 - Activate the worship space ability
 - Grab the discovery tile if there is one there by paying the cost in the top left
 - Or you can pay 1 cocoa to activate the ability of the space and take the tile
+    - If you do this option, you can perform these in any order
+
+The worship space in the palace (the action area with 3 lock spaces) works a little different
+
+- You cannot come here and just claim the discovery tile
+- You must pick one of the worship spaces to resolve here, and then you have the option of paying one cocoa to also take the tile
+
+- The ability of the worship space is just going up on the matching temple track in the center of the board
+    - The action area that shows all 3 tracks means you go up on one of your choice
+- The temple tracks are divided into different steps
+    - Minor steps have icons printed and just gain you the reward there
+    - Major steps have tiles and allow you to take your choice of any of the tiles there (paying the cost for the tile if one is shown)
+    - Instead of grabbing a tile, you can gain the reward printed on the space underneath them
+    - The penultimate step doesn't get you an immediate reward, but will get you end game scoring
+    - The final step gets you immediate points
+    - You can only advance to the final step if no one has a marker there. Advancing farther gets you nothing. 
+
+We talked about a few ways to gain discovery tiles through the worship action
+
+- Whenever you gain a discovery tile, put it in front of you
+- Masks will be used later
+- Other tiles are one time use. You can activate their ability immediately, or save them to activate later
+- When you activate a discovery tile, flip it face down to show it has been used
+- Keep it in front of you still, as it may be worth more points later
