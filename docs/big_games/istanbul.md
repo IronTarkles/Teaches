@@ -144,4 +144,28 @@ This spot lets you get bonus cards
 
 That covers all the actions. Remember, carrying out an action is always optional.
 
-As the last step of your turn, you check to see
+As the last step of your turn, you check to see if your merchant piece encountered any other types of pieces in the spot where it ended up.
+
+- Other players family members
+    - If you are in any space but the police station and encounter another player's family member, then you send them straight to jail
+    - For each family member sent to jail, gain a bonus card or 3 dollars
+- The governor (purple piece)
+    - You can draw a bonus card at the cost of either 2 dollars or discard a card to the caravansary
+    - You can choose to discard the bonus card you just drew
+- Smuggler (black piece)
+    - You may choose to gain any 1 resource
+    - If you do, you must pay 2 dollars or one other good
+- After using the ability of the governor or smuggler, roll the dice to determine where they move
+    - The total you roll is the tile number that they will move to
+- Roll separately if they were both there
+
+## Game end
+
+We'll keep taking turns until someone has collected their 5th ruby.
+
+- This triggers the end of the game
+- We will complete the round so that players have had an equal number of turns
+- All players have the chance to use any remaining bonus cards in hand
+- The player with the most rubies wins
+    - If there is a tie, the player with the most money wins
+    - If there is still a tie, the player with the most leftover goods wins
