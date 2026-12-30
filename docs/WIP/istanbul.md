@@ -118,3 +118,30 @@ We all have cylindrical pieces that are our family members.
 
 Each of the 2 mosques function in the same way, and allow you to purchase passive abilities.
 
+- Pick one of the tiles at that location that you don't already have
+- You must have the amount of the specified good on the tile. It is a check for a total, and then you pay only one of that resource to take the tile
+    - So if the tile shows 2 resources, you must have 2 of that resource in your possession, and then pay a single one
+- If you collect both different tiles at a single mosque, you will also take a ruby from there and add it to your player board
+- The mosque tiles provide passive benefits
+    - Cloth tile (red resource): At the black market and the tea house after rolling the dice you can either set a single die to a 4, or reroll both dice a single time.
+    - Fruit tile (yellow resource): Once per turn you can pay 2 dollars to return one assistant to your merchant stack
+    - Spice tile (green resource): Whenever you use one of the resource actions, you can pay 2 money to also get an additional resource of any color
+    - Jewelry tile (blue resource): Immediately unlock your 5th assistant from the side of the board and place it under your merchant stack
+- You can never have more than 1 of the same tile
+
+#### Caravansary
+
+This spot lets you get bonus cards
+
+- Draw two cards from the blue bonus card deck and discard one face up to the caravansary space
+- Those taking the action here on future turns can choose to draw from the deck or the discard pile
+- This only applies when taking the action here. Gaining bonus cards from other effects means you must draw from the deck
+- All bonus cards are detailed on your player aid
+- At any time on your turn you can play bonus cards to get their bonuses immediately, and you can play as many cards as you want.
+- Played cards go faceup to the discard pile in the caravansary space
+
+### Encounters
+
+That covers all the actions. Remember, carrying out an action is always optional.
+
+As the last step of your turn, you check to see
